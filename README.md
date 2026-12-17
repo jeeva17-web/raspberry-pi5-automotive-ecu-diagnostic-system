@@ -50,7 +50,6 @@ flowchart TD
 ## Hardware components
 Raspberry Pi 5, Arduino UNO, 2x MCP2515 modules with transceivers, DHT11, potentiometer, breadboard and jumpers, 2x 120 Ω termination resistors, power supplies, level shifting where needed. See [hardware/component-list.md](hardware/component-list.md).
 
-> ⚠️ Many MCP2515/TJA1050 modules are 5 V devices. Verify yours before connecting to 3.3 V Pi GPIO.
 
 ## Software requirements
 Raspberry Pi OS, Python 3.10+, Arduino IDE (libraries: mcp2515 by autowp, Adafruit DHT), `can-utils`, packages in `requirements.txt`.
