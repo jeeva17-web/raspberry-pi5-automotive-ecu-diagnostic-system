@@ -133,8 +133,8 @@ RPM is simulated. DHT11 measures 0-50 °C ambient air, so the F001 limit is a de
 OBD-II/UDS services, more ECU nodes, SQLite storage, alerts, CAN FD.
 
 ## Contributors
-Joshika Mary R
 Jeeva S
+Joshika Mary R
 Geoffrey Jones J
 Rajalakshmi S
 
